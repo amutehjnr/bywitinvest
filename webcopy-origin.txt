@@ -1,0 +1,416 @@
+Uri: https://code.jivosite.com/widget/HsRLkVoJhK
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\widget\HsRLkVoJhK
+Content Type: application/javascript
+
+Uri: https://code.jivosite.com/widget/oGOlk1g2bE
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\widget\oGOlk1g2bE
+Content Type: application/javascript
+
+Uri: https://fonts.googleapis.com/css?family=Poppins:500,600,700|Roboto:400,400i,500,700&amp;display=swap
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\css
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Roboto:100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic|Roboto+Slab:100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&ver=5.2.4
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\css-1
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\poppins\v23\pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z1xlEA.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\poppins\v23\pxiByp8kv8JHgFVrLEj6Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLGT9Z1xlEA.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\poppins\v23\pxiByp8kv8JHgFVrLGT9Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHQuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHQuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHXuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHXuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLl_XuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLl_XuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabVmUiA8.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabVmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbFmUiA8.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbFmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaalmUiA8.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaalmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjalmUiA8.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjalmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEalmUiA8.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEalmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEbVmUiA8.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEbVmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v47/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtalmUiA8.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\roboto\v47\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtalmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjo0oSmb2Rm.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\robotoslab\v34\BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjo0oSmb2Rm.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoa4Omb2Rm.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\robotoslab\v34\BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoa4Omb2Rm.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDIOmb2Rm.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\robotoslab\v34\BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDIOmb2Rm.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDISmb2Rm.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\robotoslab\v34\BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDISmb2Rm.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISmb2Rm.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\robotoslab\v34\BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISmb2Rm.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojIWmb2Rm.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\robotoslab\v34\BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojIWmb2Rm.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoJYOmb2Rm.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\robotoslab\v34\BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoJYOmb2Rm.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoUoOmb2Rm.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\robotoslab\v34\BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoUoOmb2Rm.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjovoSmb2Rm.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\s\robotoslab\v34\BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjovoSmb2Rm.ttf
+Content Type: font/ttf
+
+Uri: https://lucrativeetfs2.com/
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\index.htm
+Content Type: text/html
+
+Uri: https://lucrativeetfs2.com/assets/css/animate.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\animate.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/bootstrap.min.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\bootstrap.min.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/flaticon.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\flaticon.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/jquery.fancybox.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\jquery.fancybox.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/odometer-theme-default.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\odometer-theme-default.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/owl.carousel.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\owl.carousel.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/owl.theme.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\owl.theme.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/owl.transitions.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\owl.transitions.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/owl.video.play.html
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\owl.video.play.html
+Content Type: text/html
+
+Uri: https://lucrativeetfs2.com/assets/css/slick-theme.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\slick-theme.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/slick.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\slick.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/style.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\style.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/swiper.min.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\swiper.min.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/css/themify-icons.css
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\css\themify-icons.css
+Content Type: text/css
+
+Uri: https://lucrativeetfs2.com/assets/fonts/Flaticon.eot
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\Flaticon.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://lucrativeetfs2.com/assets/fonts/Flaticon.svg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\Flaticon.svg
+Content Type: image/svg+xml
+
+Uri: https://lucrativeetfs2.com/assets/fonts/Flaticon.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\Flaticon.ttf
+Content Type: font/ttf
+
+Uri: https://lucrativeetfs2.com/assets/fonts/Flaticon.woff
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\Flaticon.woff
+Content Type: font/woff
+
+Uri: https://lucrativeetfs2.com/assets/fonts/Flaticon.woff2
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\Flaticon.woff2
+Content Type: font/woff2
+
+Uri: https://lucrativeetfs2.com/assets/fonts/Flaticond41d.eot?
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\Flaticond41d.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://lucrativeetfs2.com/assets/fonts/glyphicons-halflings-regular.eot
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\glyphicons-halflings-regular.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://lucrativeetfs2.com/assets/fonts/glyphicons-halflings-regular.svg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\glyphicons-halflings-regular.svg
+Content Type: image/svg+xml
+
+Uri: https://lucrativeetfs2.com/assets/fonts/glyphicons-halflings-regular.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\glyphicons-halflings-regular.ttf
+Content Type: font/ttf
+
+Uri: https://lucrativeetfs2.com/assets/fonts/glyphicons-halflings-regular.woff
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\glyphicons-halflings-regular.woff
+Content Type: font/woff
+
+Uri: https://lucrativeetfs2.com/assets/fonts/glyphicons-halflings-regular.woff2
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\glyphicons-halflings-regular.woff2
+Content Type: font/woff2
+
+Uri: https://lucrativeetfs2.com/assets/fonts/glyphicons-halflings-regulard41d.eot?
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\glyphicons-halflings-regulard41d.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://lucrativeetfs2.com/assets/fonts/slick.eot
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\slick.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://lucrativeetfs2.com/assets/fonts/slick.svg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\slick.svg
+Content Type: image/svg+xml
+
+Uri: https://lucrativeetfs2.com/assets/fonts/slick.ttf
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\slick.ttf
+Content Type: font/ttf
+
+Uri: https://lucrativeetfs2.com/assets/fonts/slick.woff
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\slick.woff
+Content Type: font/woff
+
+Uri: https://lucrativeetfs2.com/assets/fonts/slickd41d.eot?
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\slickd41d.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://lucrativeetfs2.com/assets/fonts/themify9f24.eot?-fvbane
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\themify9f24.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://lucrativeetfs2.com/assets/fonts/themify9f24.svg?-fvbane
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\themify9f24.svg
+Content Type: image/svg+xml
+
+Uri: https://lucrativeetfs2.com/assets/fonts/themify9f24.ttf?-fvbane
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\themify9f24.ttf
+Content Type: font/ttf
+
+Uri: https://lucrativeetfs2.com/assets/fonts/themify9f24.woff?-fvbane
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\themify9f24.woff
+Content Type: font/woff
+
+Uri: https://lucrativeetfs2.com/assets/fonts/themifyd41d.eot?
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\fonts\themifyd41d.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://lucrativeetfs2.com/assets/images/ajax-loader.gif
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\ajax-loader.gif
+Content Type: image/gif
+
+Uri: https://lucrativeetfs2.com/assets/images/blog/img-1.jpg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\blog\img-1.jpg
+Content Type: image/jpeg
+
+Uri: https://lucrativeetfs2.com/assets/images/blog/img-2.jpg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\blog\img-2.jpg
+Content Type: image/jpeg
+
+Uri: https://lucrativeetfs2.com/assets/images/blog/img-3.jpg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\blog\img-3.jpg
+Content Type: image/jpeg
+
+Uri: https://lucrativeetfs2.com/assets/images/dots.png
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\dots.png
+Content Type: image/png
+
+Uri: https://lucrativeetfs2.com/assets/images/fancybox/blank.gif
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\fancybox\blank.gif
+Content Type: image/gif
+
+Uri: https://lucrativeetfs2.com/assets/images/fancybox/fancybox_loading%402x.gif
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\fancybox\fancybox_loading@2x.gif
+Content Type: image/gif
+
+Uri: https://lucrativeetfs2.com/assets/images/fancybox/fancybox_loading.gif
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\fancybox\fancybox_loading.gif
+Content Type: image/gif
+
+Uri: https://lucrativeetfs2.com/assets/images/fancybox/fancybox_overlay.png
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\fancybox\fancybox_overlay.png
+Content Type: image/png
+
+Uri: https://lucrativeetfs2.com/assets/images/fancybox/fancybox_sprite%402x.png
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\fancybox\fancybox_sprite@2x.png
+Content Type: image/png
+
+Uri: https://lucrativeetfs2.com/assets/images/fancybox/fancybox_sprite.png
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\fancybox\fancybox_sprite.png
+Content Type: image/png
+
+Uri: https://lucrativeetfs2.com/assets/images/featured-project-bg.gif
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\featured-project-bg.gif
+Content Type: image/gif
+
+Uri: https://lucrativeetfs2.com/assets/images/footer-logo.png
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\footer-logo.png
+Content Type: image/png
+
+Uri: https://lucrativeetfs2.com/assets/images/logo.png
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\logo.png
+Content Type: image/png
+
+Uri: https://lucrativeetfs2.com/assets/images/page-title.jpg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\page-title.jpg
+Content Type: image/jpeg
+
+Uri: https://lucrativeetfs2.com/assets/images/quote-bg-s2.jpg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\quote-bg-s2.jpg
+Content Type: image/jpeg
+
+Uri: https://lucrativeetfs2.com/assets/images/select-icon.html
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\select-icon.html
+Content Type: text/html
+
+Uri: https://lucrativeetfs2.com/assets/images/single-contact-widget-bg.jpg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\single-contact-widget-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://lucrativeetfs2.com/assets/images/testimonials-bg-2.png
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\testimonials-bg-2.png
+Content Type: image/png
+
+Uri: https://lucrativeetfs2.com/assets/images/testimonials-bg.png
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\images\testimonials-bg.png
+Content Type: image/png
+
+Uri: https://lucrativeetfs2.com/assets/js/bootstrap.min.js
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\js\bootstrap.min.js
+Content Type: text/javascript
+
+Uri: https://lucrativeetfs2.com/assets/js/jquery-plugin-collection.js
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\js\jquery-plugin-collection.js
+Content Type: text/javascript
+
+Uri: https://lucrativeetfs2.com/assets/js/jquery.min.js
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\js\jquery.min.js
+Content Type: text/javascript
+
+Uri: https://lucrativeetfs2.com/assets/js/script.js
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\assets\js\script.js
+Content Type: text/javascript
+
+Uri: https://lucrativeetfs2.com/ckeditor/ckeditor.js
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\ckeditor\ckeditor.js
+Content Type: text/javascript
+
+Uri: https://lucrativeetfs2.com/favicon.png
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\favicon.png
+Content Type: image/png
+
+Uri: https://lucrativeetfs2.com/images/1704778102.jpg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\images\1704778102.jpg
+Content Type: image/jpeg
+
+Uri: https://lucrativeetfs2.com/images/1717601336.jpg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\images\1717601336.jpg
+Content Type: image/jpeg
+
+Uri: https://lucrativeetfs2.com/images/1717619516.jpg
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\images\1717619516.jpg
+Content Type: image/jpeg
+
+Uri: https://lucrativeetfs2.com/images/dp.png
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\images\dp.png
+Content Type: image/png
+
+Uri: https://lucrativeetfs2.com/terms_and_conditions
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\terms_and_conditions.html
+Content Type: text/html
+
+Uri: https://themegeniuslab.com/wp-includes/wlwmanifest.xml
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\wp-includes\wlwmanifest.xml
+Content Type: text/xml
+
+Uri: https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit
+File Name: C:\Downloaded Web Sites\lucrativeetfs2.com\translate_a\element.js
+Content Type: text/javascript
+

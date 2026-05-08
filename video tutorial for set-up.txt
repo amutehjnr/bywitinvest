@@ -1,0 +1,19 @@
+Video Tutorials
+General set-up
+https://youtu.be/irnWz81lJPw
+
+SMTP/ Emailing Set-up
+https://youtu.be/c4h5rTsi5SQ
+
+Auto Profit Set-upqq
+https://youtu.be/Edam8L1Lhm4
+
+Command for Cron Job: 
+Daily Returns
+curl -s https://(your site Url)/includes/daily_cron.php
+
+Weekly
+curl -s https://(your site Url)/includes/weekly_cron.php
+
+Montly
+curl -s https://(your site Url)/includes/montly_cron.php
